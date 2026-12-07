@@ -1,0 +1,27 @@
+{
+  "engine": "Chromium 144.0.7559.96",
+  "mode": "set_content, local",
+  "passed": 19,
+  "total": 19,
+  "checks": [
+    "base profit renders",
+    "default scenario renders",
+    "hourly rate renders",
+    "mobile no horizontal document overflow",
+    "increase preset",
+    "discount preset",
+    "discount threshold",
+    "invalid input hides results and blocks export",
+    "reset restores scenario",
+    "invalid reserve blocks export",
+    "JSON download and payload",
+    "CSV download and payload",
+    "currency switch",
+    "print handler calls browser API",
+    "exact decimal point of equilibrium visible",
+    "no JS errors",
+    "no HTTP requests during calculator interactions",
+    "desktop no horizontal document overflow",
+    "catalog link present"
+  ]
+}
