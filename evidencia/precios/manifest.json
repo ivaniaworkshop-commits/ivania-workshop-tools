@@ -1,0 +1,56 @@
+{
+  "schema": "IW_EDITORIAL_INTEGRATION_MANIFEST/1",
+  "tool": "IW-C001",
+  "revision": "R002",
+  "original_r001": {
+    "bytes": 13647,
+    "sha256": "b5885c545111c7e549b912a265fd68d097d83bd1ba3edbcadaf9df3932abb371"
+  },
+  "local_tests": {
+    "node": {
+      "passed": 29,
+      "total": 29
+    },
+    "chromium": {
+      "passed": 19,
+      "total": 19,
+      "scope": "set_content local"
+    }
+  },
+  "git_remote_write": "NOT_EXECUTED",
+  "pages": "NOT_DEPLOYED_IN_THIS_ROUND",
+  "files": {
+    ".github/workflows/verify.yml": {
+      "bytes": 309,
+      "sha256": "d757abcaa42f3a1bc26132a16c56416e083d73f74593a1a3cf2146a6d821f90d"
+    },
+    "calculadoras/precios/index.html": {
+      "bytes": 16068,
+      "sha256": "0c878f1762fcba3bf0b15425b2e2f5c3d27d06f1a9baa81459312644822d9f40"
+    },
+    "docs/INTEGRACION.md": {
+      "bytes": 3073,
+      "sha256": "705d763ede0bd5e276c499bcc29debe5e183663720a0b2bef680b05b24e08af5"
+    },
+    "evidencia/precios/browser-results.json": {
+      "bytes": 774,
+      "sha256": "0c3938d3bb465042546cdfa05c9c38466ee027460e1780a36bb3eb826e9c3b27"
+    },
+    "evidencia/precios/node-results.txt": {
+      "bytes": 849,
+      "sha256": "f6aec4d1bd0a4da1d768ee515ec001ca2a26f1920b61712f42a186a947b4dd77"
+    },
+    "index.html": {
+      "bytes": 2130,
+      "sha256": "1e79e63bacafb509d13b73d106600da32175fcd0ae57df2cf70ad79c0239705f"
+    },
+    "tests/browser_smoke.py": {
+      "bytes": 3988,
+      "sha256": "dbf76187a547df14253fccd175493f788954f77782f7fa7d6f57ef688eab1333"
+    },
+    "tests/pricing.test.cjs": {
+      "bytes": 3379,
+      "sha256": "acf6fc2bc19c105d287c7b36b4ed4c179e1e824b0e8d9d3e3c36b5e8d621c554"
+    }
+  }
+}

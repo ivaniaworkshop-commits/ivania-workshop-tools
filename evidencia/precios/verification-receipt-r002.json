@@ -1,0 +1,77 @@
+{
+  "schema": "IW_EDITORIAL_VERIFICATION_RECEIPT/1",
+  "tool": "IW-C001",
+  "revision": "R002",
+  "scope": "assisted editorial integration; no deployment",
+  "package": {
+    "sha256": "8f27be471f4641ceb0e0e0517981f5b0934b4b8f439d7bb71b89ebd158341d25",
+    "bytes": 15095,
+    "entries": 9,
+    "zip_crc": "PASS",
+    "remote_git_blob_matches": 9,
+    "manifest_path": "evidencia/precios/manifest.json",
+    "verified_commit": "77e29683efb3fdcfe7b53d2b94d7b8da443aa7b3",
+    "blobs": {
+      ".github/workflows/verify.yml": "ba355ef965efd582106933ccf64f2a76535ab36a",
+      "calculadoras/precios/index.html": "8b528ad8704c8886d117ed74add3284e4a947b23",
+      "docs/INTEGRACION.md": "956c95157c277b86f0e53fdcaf79157e3c9f24aa",
+      "evidencia/precios/browser-results.json": "38a25ac112da4a7ff7f640d7bd0acca4eb5aeb53",
+      "evidencia/precios/manifest.json": "85ab8818d35b6a54dab31c9e68a3a4422041e81f",
+      "evidencia/precios/node-results.txt": "156158722781c781457d05ac83dfc7d0ddb01f2e",
+      "index.html": "dff6d12bfe638a766259da708908fab13f9de6af",
+      "tests/browser_smoke.py": "2f7e4c991615d9375dbdc0fcc6c24a7f4a448640",
+      "tests/pricing.test.cjs": "e0632a2a302855edfaac149d868f98de5a358b2e"
+    }
+  },
+  "local_historical": {
+    "node": {
+      "passed": 29,
+      "total": 29,
+      "evidence": "evidencia/precios/node-results.txt"
+    },
+    "chromium": {
+      "passed": 19,
+      "total": 19,
+      "evidence": "evidencia/precios/browser-results.json",
+      "scope": "set_content local"
+    },
+    "reexecuted_this_round": false
+  },
+  "remote_observed": [
+    {
+      "commit": "ca01ec9113678cf96ae9e99a4ad3dd28247e7bd8",
+      "run_id": 47724847237,
+      "job_id": 146320609970,
+      "passed": 29,
+      "total": 29,
+      "failed": 0,
+      "conclusion": "success",
+      "log_summary": "29/29 PASS"
+    },
+    {
+      "commit": "77e29683efb3fdcfe7b53d2b94d7b8da443aa7b3",
+      "run_id": 47881964995,
+      "job_id": 146848803600,
+      "passed": 29,
+      "total": 29,
+      "failed": 0,
+      "conclusion": "success",
+      "log_summary": "29/29 PASS"
+    }
+  ],
+  "limitations": [
+    "Remote workflow tests Node only; browser suite persisted but remote browser execution not observed.",
+    "Git blob identity is not semantic truth.",
+    "Receipt commit is separate from the evaluated commit; fresh CI required.",
+    "No Pages deployment or public HTTPS E2E observed.",
+    "No independent cryptographic executor attestation claimed."
+  ],
+  "governance": {
+    "rio_version": "V115",
+    "runtime_active": false,
+    "pr": 1,
+    "merged": false,
+    "draft": true
+  },
+  "state": "PACKAGE_9_OF_9_MATCH; REMOTE_NODE_29_OF_29_PASS_AT_VERIFIED_COMMIT; NO_DEPLOY"
+}

@@ -1,0 +1,30 @@
+PASS base profit
+PASS price +1%
+PASS price +1%, volume -3%
+PASS discount 10%
+PASS discount volume threshold
+PASS increase loss threshold
+PASS break even
+PASS hourly Muse case
+PASS hourly article case
+PASS negative price rejected
+PASS zero hours rejected
+PASS reserve 100 rejected
+PASS zero contribution no break-even
+PASS zero volume
+PASS elasticity counterexample
+PASS negative contribution no threshold
+PASS negative base profit percent undefined
+PASS complete loss of sales
+PASS invalid volume change rejected
+PASS nonfinite result rejected
+PASS reserve plus expenses
+PASS exact decimal break-even
+PASS genuine fractional excess rounds up
+PASS exact modified price break-even
+PASS unsafe integer threshold rejected
+PASS exact zero profit
+PASS exact required units after discount
+PASS blank input rejected
+PASS landing links calculator
+29/29 PASS
