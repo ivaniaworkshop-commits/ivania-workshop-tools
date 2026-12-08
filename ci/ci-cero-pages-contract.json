@@ -1,0 +1,46 @@
+{
+  "schema": "IW_CI_ZERO_ADAPTER_CANDIDATE/1",
+  "repository": "ivaniaworkshop-commits/ivania-workshop-tools",
+  "approved_product_commit": "95b3bb835c0fc7b26d632c3bdb47aed504a31376",
+  "suite": {
+    "path": "tests/pages_e2e.py",
+    "git_blob": "2e497e83e99f18228b2856084dc8131d9db2e3df",
+    "expected_checks": 28,
+    "target": "https://ivaniaworkshop-commits.github.io/ivania-workshop-tools/"
+  },
+  "entrypoint": "bash ci/run-pages-e2e.sh",
+  "environment": {
+    "python": "3.12",
+    "playwright": "1.58.0",
+    "os": "Ubuntu 24.04"
+  },
+  "authorization": {
+    "scope": "public read-only HTTPS verification",
+    "arbitrary_commands": false,
+    "credentials_required": false,
+    "production_writes": false
+  },
+  "routing": {
+    "primary_target": "CI_CERO_R007_STATIC_GATE_PLUS_AUTHORIZED_EXTERNAL_FUNCTIONAL_RUNNER",
+    "current_observed_provider": "github-actions",
+    "fallback_on": "provider_unavailable_only",
+    "security_hold": "stop",
+    "actions_postprobe": "required_when_available"
+  },
+  "receipt": {
+    "required": [
+      "commit",
+      "suite_sha256",
+      "provider",
+      "timestamp_utc",
+      "engine",
+      "url",
+      "html_sha256",
+      "passed",
+      "total",
+      "checks"
+    ],
+    "provider_label_is_not_attestation": true
+  },
+  "state": "PROGRAMMED_CANDIDATE_NOT_REGISTERED_NOT_EXECUTED"
+}
